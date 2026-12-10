@@ -1,0 +1,15 @@
+pretrained_models:
+  YOLO11n:
+    weights: "yolo11n.pt"
+    description: "Ultralytics YOLO11 Nano - fastest, smallest footprint for CPU"
+  YOLO11s:
+    weights: "yolo11s.pt"
+    description: "Ultralytics YOLO11 Small - balanced speed and accuracy"
+  YOLOv8n:
+    weights: "yolov8n.pt"
+    description: "Ultralytics YOLOv8 Nano - lightweight baseline"
+  YOLOv8s:
+    weights: "yolov8s.pt"
+    description: "Ultralytics YOLOv8 Small - higher accuracy baseline"
+
+custom_models: {}
